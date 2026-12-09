@@ -406,7 +406,7 @@ apiKeyInput.addEventListener("keydown", (event) => {
   if (event.key === "Enter") startMonitoring();
 });
 
-// ---------- Click anywhere on the map ----------
+// ---------- Click bisan asa sa map ----------
 map.on("click", (event) => {
   const point = event.latlng.wrap();
   const place = { name: "Selected location", lat: point.lat, lon: point.lng, custom: true };
