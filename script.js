@@ -1,6 +1,6 @@
 "use strict";
 
-// ---------- Cities we monitor ----------
+// ---------- Cities nga atong Gina  monitor ----------
 const cities = [
   { name: "Manila", lat: 14.5995, lon: 120.9842 },
   { name: "Baguio City", lat: 16.4023, lon: 120.596 },
@@ -14,7 +14,7 @@ const cities = [
   { name: "Manolo Fortich", lat: 8.3694, lon: 124.8644 },
 ];
 
-// ---------- Map ----------
+// ----------mao ni Ang Map ----------
 const map = L.map("map").setView([11.2, 123.0], 6);
 
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
