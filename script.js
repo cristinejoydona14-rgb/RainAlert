@@ -1,6 +1,6 @@
 "use strict";
 
-// ---------- Cities nga atong Gina  monitor ----------
+// ----------Cities nga atong Gina  monitor----------
 const cities = [
   { name: "Manila", lat: 14.5995, lon: 120.9842 },
   { name: "Baguio City", lat: 16.4023, lon: 120.596 },
