@@ -53,6 +53,7 @@ header p {
 }
 
 /* Animated rain in the header */
+
 header::after {
   content: "";
   position: absolute;
