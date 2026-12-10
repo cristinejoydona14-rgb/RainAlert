@@ -76,6 +76,7 @@ body.theme-mist header::after {
 }
 
 /* ---------- Layout ---------- */
+
 main {
   max-width: 1050px;
   margin: 20px auto;
