@@ -35,7 +35,7 @@ const banner = document.getElementById("alertBanner");
 const opacityInput = document.getElementById("opacity");
 const opacityLabel = document.getElementById("opacityLabel");
 
-// ---------- Settings and saved data ----------
+// ---------- Settings ug saved data ----------
 const CACHE_MS = 10 * 60 * 1000; // keep results for 10 minutes kebali kung mag kuha tag info nga Wala pa Ang 10 min mao ra japon iyang eh hatag nga info Kay every 10 minutes man Siya mag store sa kania nga app
 const REFRESH_MS = 10 * 60 * 1000; // check the cities again every 10 minutes 
 
