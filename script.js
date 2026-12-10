@@ -116,7 +116,7 @@ async function requestWeather(endpoint, place) {
   return data;
 }
 
-// ---------- Map layers (rainfall, clouds, ...) ----------
+// ---------- Map layers (rainfall, clouds, temperature) ----------
 function getOwmLayer(name) {
   if (!owmLayers[name]) {
     owmLayers[name] = L.tileLayer(
