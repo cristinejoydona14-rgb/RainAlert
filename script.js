@@ -36,7 +36,7 @@ const opacityInput = document.getElementById("opacity");
 const opacityLabel = document.getElementById("opacityLabel");
 
 // ---------- Settings ug saved data ----------
-const CACHE_MS = 10 * 60 * 1000; // keep results for 10 minutes kebali kung mag kuha tag info nga Wala pa Ang 10 min mao ra japon iyang eh hatag nga info Kay every 10 minutes man Siya mag store sa kania nga app
+const CACHE_MS = 10 * 60 * 1000; // keep results for 10 minutes 
 const REFRESH_MS = 10 * 60 * 1000; // check the cities again every 10 minutes 
 
 const cache = new Map(); // eh  saved API results
@@ -88,7 +88,7 @@ async function requestWeather(endpoint, place) {
   const apiKey = apiKeyInput.value.trim();
   if (!apiKey) throw new Error("Enter your OpenWeather API key first.");
 
-  // If we asked for the same thing less than 10 minutes ago, reuse it.
+  // If we asked for the same thing less than 10 minutes ago, reuse it. 
   const cacheId = `${endpoint}|${place.lat.toFixed(3)},${place.lon.toFixed(3)}|${apiKey}`;
   const saved = cache.get(cacheId);
   if (saved && Date.now() - saved.time < CACHE_MS) return saved.data;
