@@ -10,6 +10,7 @@
 }
 
 /* ang header color changes (ga bag o) with the weather of the selected place */
+
 body.theme-clear  { --header-bg: #c4620f; }
 body.theme-clouds { --header-bg: #4a5b70; }
 body.theme-rain   { --header-bg: #1b4f9c; }
